@@ -77,14 +77,15 @@ p{margin:0}
 .reg-top{display:flex;justify-content:space-between;align-items:baseline;padding:14px 20px 12px 80px;height:52px;border-bottom:1.5px solid var(--sky-deep);background:var(--sky);position:relative}
 .reg-top strong{font:700 17px var(--display);letter-spacing:.01em}
 .reg-top span{font-size:13px;color:var(--ink-soft)}
-.reg-cols{display:grid;grid-template-columns:64px 1.1fr 1.6fr 1fr;font-size:12.5px;color:var(--ink-soft);font-weight:500;height:48px;align-items:end;padding-bottom:8px;position:relative}
+.reg-cols{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.35fr) 112px;font-size:12.5px;color:var(--ink-soft);font-weight:500;height:48px;align-items:end;padding-bottom:8px;position:relative}
 .reg-cols span:first-child{text-align:center}
 .reg-rows{list-style:none;margin:0;padding:0;position:relative}
-.reg-rows li{display:grid;grid-template-columns:64px 1.1fr 1.6fr 1fr;height:48px;align-items:center;position:relative;color:var(--ballpoint);font-size:16px;line-height:1.2}
+.reg-rows li{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.35fr) 112px;height:48px;align-items:center;position:relative;color:var(--ballpoint);font-size:16px;line-height:1.2}
 .reg-rows .t{text-align:center;font-size:14px}
 .reg-rows .src{display:flex;align-items:center;gap:7px;color:var(--ink)}
 .reg-rows .src i{width:9px;height:9px;border-radius:50%;flex:none}
-.reg-rows .q{padding-right:10px}
+.reg-rows .q{padding-right:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reg-rows .src{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:8px}
 .stamp{justify-self:start;font:600 12.5px/1 var(--display);letter-spacing:.06em;color:var(--saffron);border:1.8px solid var(--saffron);border-radius:5px;padding:6px 8px 4px;transform:rotate(-5deg);opacity:.9;background:rgba(234,244,252,.6)}
 .stamp.wait{color:#b8673f;border-color:#d99773;background:var(--marigold-wash);transform:rotate(3deg)}
 .reg-foot{display:flex;justify-content:space-between;padding:14px 20px 16px 80px;font-size:13px;color:var(--ink-soft);border-top:1px solid var(--rule);background:#fff;position:relative}
