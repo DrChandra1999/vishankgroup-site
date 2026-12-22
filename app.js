@@ -65,7 +65,7 @@
       }
       err.textContent = '';
       var text = 'Hello ViShank, I would like a free hospital check.\nHospital: ' + h + '\nArea: ' + a + '\nWhatsApp: ' + p;
-      window.open('https://wa.me/919265390166?text=' + encodeURIComponent(text), '_blank', 'noopener');
+      window.open('https://wa.me/919307970382?text=' + encodeURIComponent(text), '_blank', 'noopener');
     });
   }
 })();
